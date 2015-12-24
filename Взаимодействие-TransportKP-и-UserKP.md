@@ -3,13 +3,14 @@
 Публикуется клиентом один раз
 Содержит свойства
 * hasRoute - Route
-* __processed - ??? (нужно ли?)__
-* tspType - string. Тип маршрута open/closed. (__может перенести в Route?__)
+
 
 ## Route
+* tspType - string. Тип маршрута open/closed.
 * hasPoint. Содержит точки (Point) для построение по ним маршрута (__кроме начальной точки, она совпадает с положением пользователя (???)__)
 * hasMovement. Результат работы TransportKP — перемещения между точками
 * hasStartMovement. Первый Movement
+* processed - свойство обновляется TransportKP при обновлении маршрута. 
 
 ## User
 * provides - Schedule. Пока каждый UserKP может создать только один Schedule (_нужно ли больше?__)
@@ -26,3 +27,8 @@
 * Старый Location не удаляет, т.к. на него может ссылаться SearchRequest
 
 ## Подписка на Schedule
+Подписывается на свойство processed объекта Route.
+
+## Завершение работы
+Отписывается от свойства processed объекта Route
+Удаляет из SIB'а созданные ранее объекты Schedule, Route и User.
