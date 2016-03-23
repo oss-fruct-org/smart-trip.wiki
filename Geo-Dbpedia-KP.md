@@ -18,6 +18,6 @@ WHERE { ?poi a geo:SpatialThing ; foaf:name ?label ;  geo:lat ?lat ; geo:long ?l
 * Результат публикуется в smartspace.
 
 ## Запуск
-`geo_db_kp`
+`.//geo_db_kp`
 
 Для работы требуется наличие в текущем каталоге файла config.ini
