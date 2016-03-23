@@ -8,5 +8,6 @@
 ## Запуск
 Требует указания ключа wikimapia в файле config.ini
 ```
-[WMLoader]                                                                                                            Key=XXXXXXXX-XXXXXXXX-XXXXXXXX-XXXXXXXX-XXXXXXXX-XXXXXXXX-XXXXXXXX-XXXXXXXX
+[WMLoader]
+Key=XXXXXXXX-XXXXXXXX-XXXXXXXX-XXXXXXXX-XXXXXXXX-XXXXXXXX-XXXXXXXX-XXXXXXXX
 ```
